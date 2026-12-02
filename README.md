@@ -1,5 +1,7 @@
 # Traveler's Notebook Valley Edition - Frontend ✈️📓  
-# [Link al sito](https://travelers-notebook-valley-frontend.vercel.app/) :woman_technologist: NOTA BENE: Attualmente il servizio di backend del sito è disattivato.
+# [Link al sito](https://travelers-notebook-valley-frontend.vercel.app/) :woman_technologist: 
+
+NOTA BENE: Il DB è hostato tramite il servizio gratuito AIVEN, per cui il caricamento dei dati potrebbe essere lento.
 # [Backend](https://github.com/Elisa-Ra/travelers-notebook-valley-backend)
 
 
